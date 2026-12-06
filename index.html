@@ -115,13 +115,16 @@
       color:#00a2ff;
     }
 
+    /* スマートフォンのヘッダー */
     @media (max-width:768px) {
       .header-nav {
-        gap:16px;
+        margin-inline:auto;
+        flex-shrink:0;
+        gap:10px;
       }
 
       .header-nav a {
-        font-size:14px;
+        font-size:13px;
       }
     }
 
@@ -454,11 +457,27 @@
       margin-top:2rem;
     }
 
+    /* SNSアイコンの配置 */
+    .footer-sns {
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      gap:2rem;
+      padding:1rem 0;
+    }
+
+    /* SNSリンクの下線を削除 */
+    .footer-sns a {
+      display:block;
+      text-decoration:none;
+      line-height:0;
+    }
+
     .footer-sns img {
+      display:block;
       width:3rem;
       height:auto;
-      margin:1rem;
-      vertical-align:middle;
+      margin:0;
     }
 
     .line-icon {
@@ -466,9 +485,10 @@
       overflow:hidden;
     }
 
+    /* フッターのナビゲーション */
     .footer-links {
       display:flex;
-      flex-wrap:wrap;
+      flex-wrap:nowrap;
       justify-content:center;
       gap:.8rem;
       margin-bottom:.5rem;
@@ -478,6 +498,7 @@
       color:#fff;
       text-decoration:none;
       white-space:nowrap;
+      flex-shrink:0;
     }
 
     .footer-links a:hover {
@@ -488,6 +509,39 @@
       font-size:.9rem;
       color:#ccc;
       margin:.5rem 0 0;
+    }
+
+    /* スマートフォンのフッター */
+    @media (max-width:768px) {
+      .footer-links {
+        flex-wrap:nowrap;
+        justify-content:flex-start;
+        gap:10px;
+        overflow-x:auto;
+        -webkit-overflow-scrolling:touch;
+      }
+
+      .footer-links::-webkit-scrollbar {
+        display:none;
+      }
+
+      .footer-links a {
+        font-size:12px;
+        flex-shrink:0;
+        white-space:nowrap;
+      }
+
+      .footer-links a:first-child {
+        margin-left:auto;
+      }
+
+      .footer-links a:last-child {
+        margin-right:auto;
+      }
+
+      .footer-copy {
+        font-size:.75rem;
+      }
     }
   </style>
 </head>
